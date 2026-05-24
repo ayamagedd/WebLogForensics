@@ -113,16 +113,16 @@ pandas
 ## 📸 Screenshots
 
 ### Upload Interface
-![Upload Interface](https://github.com/user-attachments/assets/75cfeb6b-e938-448c-a299-1373dfba91ef)
+![Upload Interface](https://github.com/user-attachments/assets/abf58d5d-ed19-4f60-a0e9-981c221c2830)
 
 ### Overview Dashboard
-![Overview Dashboard](https://github.com/user-attachments/assets/abf58d5d-ed19-4f60-a0e9-981c221c2830)
+![Overview Dashboard](https://github.com/user-attachments/assets/03342381-3287-4ee1-a91d-573eb0d5d00e)
 
 ### Flagged Threat Actors
-![Threat Actors](https://github.com/user-attachments/assets/c30450bb-f0a4-468d-b590-a78123884a17)
+![Threat Actors](https://github.com/user-attachments/assets/75cfeb6b-e938-448c-a299-1373dfba91ef)
 
 ### Full Forensics Report
-![Forensics Report](https://github.com/user-attachments/assets/03342381-3287-4ee1-a91d-573eb0d5d00e)
+![Forensics Report](https://github.com/user-attachments/assets/c30450bb-f0a4-468d-b590-a78123884a17)
 
 
 ---
